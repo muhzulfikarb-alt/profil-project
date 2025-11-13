@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Profil Pribadi Saya</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Variabel Warna untuk konsistensi */
+        :root {
+            --primary-color: #007BFF;
+            --secondary-color: #f4f4f9;
+            --text-color: #333;
+            --light-color: #ffffff;
+            --shadow-color: rgba(0, 0, 0, 0.1);
+        }
+
+        /* Reset dasar dan styling untuk body */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Kontainer utama untuk membungkus konten */
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 30px;
+            background: var(--light-color);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px var(--shadow-color);
+        }
+
+        /* Header dengan foto profil dan nama */
+        .header {
+            display: flex;
+            align-items: center;
+            text-align: left;
+            padding-bottom: 20px;
+            border-bottom: 2px solid var(--secondary-color);
+        }
+
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%; /* Membuat gambar menjadi bulat */
+            border: 5px solid var(--primary-color);
+            object-fit: cover; /* Memastikan gambar tidak gepeng */
+            margin-right: 30px;
+        }
+
+        .header-info h1 {
+            margin: 0;
+            color: var(--primary-color);
+            font-size: 2.5em;
+            font-weight: 700;
+        }
+
+        .header-info p {
+            margin: 5px 0 0;
+            font-size: 1.2em;
+            color: #666;
+        }
+
+        /* Styling untuk setiap bagian konten */
+        .section {
+            margin-top: 30px;
+        }
+
+        .section h2 {
+            color: var(--primary-color);
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--secondary-color);
+            margin-bottom: 20px;
+        }
+
+        /* Tabel yang lebih modern */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table th, table td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        table th {
+            background-color: var(--primary-color);
+            color: var(--light-color);
+        }
+
+        table tr:nth-child(even) {
+            background-color: var(--secondary-color);
+        }
+
+        /* List yang lebih menarik */
+        .hobby-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            list-style: none;
+            padding: 0;
+        }
+
+        .hobby-list li {
+            background: var(--secondary-color);
+            padding: 15px;
+            border-radius: 5px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .hobby-list li:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 10px var(--shadow-color);
+        }
+
+        /* Formulir yang lebih rapi */
+        form fieldset {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            background-color: #fdfdfd;
+        }
+
+        form legend {
+            padding: 0 10px;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        form label {
+            font-weight: 600;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        form input[type="text"],
+        form input[type="email"],
+        form input[type="password"] {
+            width: calc(100% - 20px);
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        
+        .radio-group, .checkbox-group {
+            margin-bottom: 15px;
+        }
+
+        .radio-group label, .checkbox-group label {
+            font-weight: 400; /* Berat font normal untuk pilihan */
+        }
+        
+        .radio-group input, .checkbox-group input {
+            margin-right: 8px;
+        }
+
+        /* Tombol Submit Interaktif */
+        button {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: var(--light-color);
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #0056b3; /* Warna lebih gelap saat disentuh cursor */
+        }
+    </style>
+    </head>
+<body>
+
+    <div class="container">
+
+        <header id="header-profil" class="header" title="Bagian Atas Profil">
+            <img src="profilmuka.jpg" alt="Foto Profil Saya" class="profile-pic">
+            <div class="header-info">
+                <h1>Muh Zulfikar B</h1>
+                <p>NIM: 246270020</p>
+                <p>Mahasiswa sistem informasi</p>
+            </div>
+        </header>
+
+        <section id="biodata" class="section">
+            <h2 title="Informasi detail saya">Biodata Diri</h2>
+            <table>
+                <tr>
+                    <th>Informasi</th>
+                    <th>Keterangan</th>
+                </tr>
+                <tr>
+                    <td><strong>Tanggal Lahir</strong></td>
+                    <td>20 April 2006</td>
+                </tr>
+                 <tr>   
+                    <td><strong>NIM</strong></td>
+                    <td>246270020</td>
+                 </tr>
+                <tr>
+                    <td><strong>Alamat</strong></td>
+                    <td>Jl. HABIB MUHAMMAD AL-JUFRI</td>
+                </tr>
+                <tr>
+                    <td><strong>Email</strong></td>
+                    <td>muhzulfikarbustamin@gmail.com</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="hobi" class="section">
+            <h2 title="Kegiatan yang saya sukai">Hobi & Aktivitas</h2>
+            <ul class="hobby-list">
+                <li>Membaca Buku</li>
+                <li>Mendengarkan musik</li>
+                <li>Menonton Film/anime</li>
+                <li>dance</li>
+            </ul>
+        </section>
+
+        <section id="kontak" class="section">
+            <h2 title="Kirim pesan kepada saya">Hubungi Saya</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Formulir Kontak</legend>
+                    
+                    <div>
+                        <label for="nama">Nama Lengkap:</label>
+                        <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda..." required>
+                    </div>
+
+                    <div>
+                        <label for="nama">NIM:</label>
+                        <input type="password" id="nim" name="nim" placeholder="Masukkan nim Anda..." required>
+                    </div>
+
+                    <div>
+                        <label for="email">Alamat Email:</label>
+                        <input type="email" id="email" name="email" placeholder="contoh@email.com..." required>
+                    </div>
+                    
+                    <div class="radio-group">
+                        <label>Jenis Kelamin:</label>
+                         <label for="pria">Pria</label>
+                        <input type="radio" id="pria" name="jenis_kelamin" value="Pria">
+                        <label for="wanita">Wanita</label>
+                        <input type="radio" id="wanita" name="jenis_kelamin" value="Wanita" style="margin-left: 20px;">
+                    </div>
+                    
+                    <div class="checkbox-group">
+                        <label>Hobi yang Paling Diminati:</label>
+                        <label for="hobi1">Membaca</label>
+                        <input type="checkbox" id="hobi1" name="hobi" value="Membaca">
+                        <label for="hobi2">Olahraga</label>
+                        <input type="checkbox" id="hobi2" name="hobi" value="Olahraga">
+                        <label for="hobi3">Musik</label>
+                        <input type="checkbox" id="hobi3" name="hobi" value="Musik">
+                    </div>
+                    
+                    <div>
+                        <button type="submit">Kirim Pesan</button>
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+
+    </div></body>
+</html>
